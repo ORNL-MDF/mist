@@ -1,6 +1,7 @@
 import json
 import pandoc
 import os
+import sys
 from enum import Enum
 
 
@@ -466,7 +467,18 @@ class MaterialInformation:
         thermal_conductivity_2 = self.get_property(
             "thermal_conductivity_liquid", code_name, reference_temperature
         )
-        emissivity = self.get_property("emissivity", code_name, reference_temperature)
+        if "emissivity" in self.properties:
+            emissivity = self.get_property(
+                "emissivity", code_name, reference_temperature
+            )
+            emissivity_line = f"\n\t\t\temissivity {emissivity} ;"
+        else:
+            emissivity_line = ""
+            print(
+                f"Warning: 'emissivity' is missing from material '{self.name}'; "
+                f"it will not be written to the {code_name} input file.",
+                file=sys.stderr,
+            )
 
         content = (
             f"materials\n{{"
@@ -480,7 +492,7 @@ class MaterialInformation:
             f"\n\t\t\tspecific_heat {specific_heat_1} ;"
             f"\n\t\t\tthermal_conductivity_x {thermal_conductivity_1} ;"
             f"\n\t\t\tthermal_conductivity_z {thermal_conductivity_1} ;"
-            f"\n\t\t\temissivity {emissivity} ;"
+            f"{emissivity_line}"
             f"\n\t\t}}"
             f"\n\t\tliquid"
             f"\n\t\t{{"
@@ -488,7 +500,7 @@ class MaterialInformation:
             f"\n\t\t\tspecific_heat {specific_heat_2} ;"
             f"\n\t\t\tthermal_conductivity_x {thermal_conductivity_2} ;"
             f"\n\t\t\tthermal_conductivity_z {thermal_conductivity_2} ;"
-            f"\n\t\t\temissivity {emissivity} ;"
+            f"{emissivity_line}"
             f"\n\t\t}}"
             f"\n\tsolidus {self.properties['solidus_eutectic_temperature'].value} ;"
             f"\n\tliquidus {self.properties['liquidus_temperature'].value} ;"
