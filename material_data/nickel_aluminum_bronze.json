@@ -1,0 +1,78 @@
+{
+    "name": "Nickel Aluminum Bronze",
+    "thermophysical_properties" : {
+        "density": {
+            "print_name": "Density",
+            "value": 7590,
+            "unit": "kg/m^3",
+            "reference": "Ivan Richardson, Guide to Nickel Aluminum Bronze for Engineers, Copper Development Association Publication 222, 2016.",
+            "uncertainty": "None",
+            "print_symbol": "\\rho"
+        },
+        "specific_heat_solid": {
+            "print_name": "Specific heat capacity (solid), at 933 K",
+            "value": 672.3, 
+            "unit": "J/(kg~K)",
+            "reference": "Sean M> Orzolek and Charles R. Fisher, Temperature-Dependent Material Property Database for C63200 Nickel-Aluminum Bronze (NAB) Plate, Naval Surface Warfare Center Carderock Division Technical Report, 2022.",
+            "uncertainty": "None",
+            "print_symbol": "c_{p,s}"
+        },
+        "specific_heat_liquid": {
+            "print_name": "Specific heat capacity (liquid)",
+            "value": 672.3, 
+            "unit": "J/(kg~K)",
+            "reference": "Sean M> Orzolek and Charles R. Fisher, Temperature-Dependent Material Property Database for C63200 Nickel-Aluminum Bronze (NAB) Plate, Naval Surface Warfare Center Carderock Division Technical Report, 2022.",
+            "uncertainty": "None",
+            "print_symbol": "c_{p,l}"
+        },
+        "thermal_conductivity_solid": {
+            "print_name": "Thermal conductivity (solid), at 323 K",
+            "value": 38.58,
+            "unit": "J/(m~s~K)",
+            "reference": "Sean M> Orzolek and Charles R. Fisher, Temperature-Dependent Material Property Database for C63200 Nickel-Aluminum Bronze (NAB) Plate, Naval Surface Warfare Center Carderock Division Technical Report, 2022.",
+            "uncertainty": "None",
+            "print_symbol": "k_{s}"
+        },
+        "thermal_conductivity_liquid": {
+            "print_name": "Thermal conductivity (liquid)",
+            "value": 38.58, 
+            "unit": "J/(m~s~K)",
+            "reference": "Sean M> Orzolek and Charles R. Fisher, Temperature-Dependent Material Property Database for C63200 Nickel-Aluminum Bronze (NAB) Plate, Naval Surface Warfare Center Carderock Division Technical Report, 2022.",
+            "uncertainty": "None",
+            "print_symbol": "k_{l}"
+        },
+        "thermal_expansion": {
+            "print_name": "Thermal expansion, linear, at 933 K",
+            "value": 2.594e-5,
+            "unit": "1/K",
+            "reference": "Sean M> Orzolek and Charles R. Fisher, Temperature-Dependent Material Property Database for C63200 Nickel-Aluminum Bronze (NAB) Plate, Naval Surface Warfare Center Carderock Division Technical Report, 2022.",
+            "uncertainty": "None",
+            "print_symbol": "\\beta"
+        },
+        "latent_heat_fusion": {
+            "print_name": "Latent heat of fusion",
+            "value": 1.153e5,
+            "unit": "J/kg",
+            "reference": "Sean M> Orzolek and Charles R. Fisher, Temperature-Dependent Material Property Database for C63200 Nickel-Aluminum Bronze (NAB) Plate, Naval Surface Warfare Center Carderock Division Technical Report, 2022.",
+            "uncertainty": "None",
+            "print_symbol": "L_{f}"
+        },
+        "liquidus_temperature": {
+            "print_name": "Liquidus temperature",
+            "value": 1359,
+            "unit": "K",
+            "reference": "Sean M> Orzolek and Charles R. Fisher, Temperature-Dependent Material Property Database for C63200 Nickel-Aluminum Bronze (NAB) Plate, Naval Surface Warfare Center Carderock Division Technical Report, 2022.",
+            "uncertainty": "None",
+            "print_symbol": "T_{l}"
+        },
+        "solidus_eutectic_temperature": {
+            "print_name": "Solidus/eutecic temperature",
+            "value": 1334,
+            "unit": "K",
+            "reference": "Sean M> Orzolek and Charles R. Fisher, Temperature-Dependent Material Property Database for C63200 Nickel-Aluminum Bronze (NAB) Plate, Naval Surface Warfare Center Carderock Division Technical Report, 2022.",
+            "uncertainty": "None",
+            "print_symbol": "T_{s}"
+        }
+    },
+    "note": "High quality data for the thermal conductivity and specific heat of the liquid are not available, so the solid values are used. For simplicity, scalar values are used for all properties, although the listed references in many cases have temperature dependent values."
+}
