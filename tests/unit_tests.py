@@ -31,7 +31,7 @@ class TestSuite(unittest.TestCase):
     def test_material_information_creation(self):
         # Create from the SS316L JSON file
         path_to_example_data = os.path.join(
-            os.path.dirname(__file__), "../examples/SS316L.json"
+            os.path.dirname(__file__), "../material_data/SS316L.json"
         )
         mat = mist.core.MaterialInformation(path_to_example_data)
 
@@ -59,7 +59,7 @@ class TestSuite(unittest.TestCase):
 
         # Create from the AlCu JSON file
         path_to_example_data = os.path.join(
-            os.path.dirname(__file__), "../examples/AlCu.json"
+            os.path.dirname(__file__), "../material_data/AlCu.json"
         )
         mat = mist.core.MaterialInformation(path_to_example_data)
 
@@ -117,7 +117,7 @@ class TestSuite(unittest.TestCase):
 
     def test_write_markdown(self):
         path_to_example_data = os.path.join(
-            os.path.dirname(__file__), "../examples/SS316L.json"
+            os.path.dirname(__file__), "../material_data/SS316L.json"
         )
         mat = mist.core.MaterialInformation(path_to_example_data)
 
@@ -160,7 +160,7 @@ class TestSuite(unittest.TestCase):
 
     def test_write_adamantine(self):
         path_to_example_data = os.path.join(
-            os.path.dirname(__file__), "../examples/SS316L.json"
+            os.path.dirname(__file__), "../material_data/SS316L.json"
         )
         mat = mist.core.MaterialInformation(path_to_example_data)
         current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -177,7 +177,7 @@ class TestSuite(unittest.TestCase):
 
     def test_write_additivefoam(self):
         path_to_example_data = os.path.join(
-            os.path.dirname(__file__), "../examples/SS316L.json"
+            os.path.dirname(__file__), "../material_data/SS316L.json"
         )
         mat = mist.core.MaterialInformation(path_to_example_data)
         transport_filepath, thermo_filepath = mat.write_additivefoam_input()
@@ -192,7 +192,7 @@ class TestSuite(unittest.TestCase):
 
     def test_write_3dthesis(self):
         path_to_example_data = os.path.join(
-            os.path.dirname(__file__), "../examples/SS316L.json"
+            os.path.dirname(__file__), "../material_data/SS316L.json"
         )
         mat = mist.core.MaterialInformation(path_to_example_data)
         current_dir = os.path.dirname(os.path.abspath(__file__))

@@ -1,0 +1,78 @@
+{
+    "name": "17-4PH",
+    "thermophysical_properties" : {
+        "density": {
+            "print_name": "Density at 298 K",
+            "value": 7806,
+            "unit": "kg/m^3",
+            "reference": "https://www.upmet.com/sites/default/files/datasheets/17-4-ph.pdf (Accessed 8/15/24)",
+            "uncertainty": "None",
+            "print_symbol": "\\rho"
+        },
+        "specific_heat_solid": {
+            "print_name": "Specific heat capacity (solid) at 925 K",
+            "value": 779.0, 
+            "unit": "J/(kg~K)",
+            "reference": "H.J. Rack, Physical and Mechanical Properties of Cast 17-4 PH Stainless Steel, Sandia National Laboratories, 1981.",
+            "uncertainty": "None",
+            "print_symbol": "c_{p,s}"
+        },
+        "specific_heat_liquid": {
+            "print_name": "Specific heat capacity (liquid)",
+            "value": 779.0,
+            "unit": "J/(kg~K)",
+            "reference": "H.J. Rack, Physical and Mechanical Properties of Cast 17-4 PH Stainless Steel, Sandia National Laboratories, 1981.",
+            "uncertainty": "None",
+            "print_symbol": "c_{p,l}"
+        },
+        "thermal_conductivity_solid": {
+            "print_name": "Thermal conductivity (solid) at 794 K",
+            "value": 20.6,
+            "unit": "J/(m~s~K)",
+            "reference": "H.J. Rack, Physical and Mechanical Properties of Cast 17-4 PH Stainless Steel, Sandia National Laboratories, 1981.",
+            "uncertainty": "None",
+            "print_symbol": "k_{s}"
+        },
+        "thermal_conductivity_liquid": {
+            "print_name": "Thermal conductivity (liquid)",
+            "value": 20.6, 
+            "unit": "J/(m~s~K)",
+            "reference": "H.J. Rack, Physical and Mechanical Properties of Cast 17-4 PH Stainless Steel, Sandia National Laboratories, 1981.",
+            "uncertainty": "None",
+            "print_symbol": "k_{l}"
+        },
+        "thermal_expansion": {
+            "print_name": "Thermal expansion, linear, at 700 K",
+            "value": 1.12e-5,
+            "unit": "1/K",
+            "reference": "https://www.upmet.com/sites/default/files/datasheets/17-4-ph.pdf (Accessed 8/15/24)",
+            "uncertainty": "None",
+            "print_symbol": "\\beta"
+        },
+        "latent_heat_fusion": {
+            "print_name": "Latent heat of fusion",
+            "value": 2.299e5,
+            "unit": "J/kg",
+            "reference": "Li, Tsai, Hwang, Numerical simluation of the solidfication microstructure of a 17-4PH stainless steel investment casting and its experimental verification, Modelling Simul. Mater. Sci. Eng. 16 045009, 2008",
+            "uncertainty": "None",
+            "print_symbol": "L_{f}"
+        },
+        "liquidus_temperature": {
+            "print_name": "Liquidus temperature",
+            "value": 1764,
+            "unit": "K",
+            "reference": "https://mymetco.oerlikon.com/en-us/product/metcoadd174pha (Accessed 8/15/24)",
+            "uncertainty": "None",
+            "print_symbol": "T_{l}"
+        },
+        "solidus_eutectic_temperature": {
+            "print_name": "Solidus/eutecic temperature",
+            "value": 1729,
+            "unit": "K",
+            "reference": "https://mymetco.oerlikon.com/en-us/product/metcoadd174pha (Accessed 8/15/24)",
+            "uncertainty": "None",
+            "print_symbol": "T_{s}"
+        }
+    },
+    "note": "High quality data for the thermal conductivity and specific heat of the liquid are not available, so the solid values are used. For simplicity, scalar values are used for all properties, although the listed references in many cases have temperature dependent values."
+}
